@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+run_all_log.txt
+summary.md
+!results/summary.md
+.DS_Store

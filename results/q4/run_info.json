@@ -1,0 +1,17 @@
+{
+  "model": "qwen2.5-coder:7b-instruct-q4_K_M",
+  "options": {
+    "temperature": 0.0,
+    "seed": 42,
+    "num_predict": 1024,
+    "num_ctx": 8192
+  },
+  "max_repairs": 3,
+  "test_timeout_s": 30,
+  "file_bytes": 4683087561,
+  "parameter_count": 7615616512,
+  "bits_per_weight": 4.92,
+  "quantization_label": "Q4_K_M",
+  "loaded_bytes": 5148633988,
+  "ollama_version": "0.40.18"
+}
