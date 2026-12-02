@@ -18,7 +18,8 @@ So: **if a compressed model can see its test failures and try again, does it win
 - **Benchmark:** HumanEval+ (164 problems), scored with [EvalPlus](https://github.com/evalplus/evalplus) 0.3.1.
 - **Repair loop:** the model's code runs against the original HumanEval tests ("visible"). On failure, the
   error output (up to 2,000 characters) goes back to the model, up to 3 rounds. The final answer is graded
-  on the full HumanEval+ suite ("hidden"), which the model never sees.
+  on the full HumanEval+ suite ("hidden"): the original tests plus EvalPlus's much larger set of extra
+  tests, which the model never sees.
 - **Decoding:** greedy (temperature 0, seed 42), one run per problem.
 - **Statistics:** exact McNemar test on paired pass/fail against 8-bit, and Fisher's exact test on
   one-shot vs. loop solves.
